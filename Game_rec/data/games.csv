@@ -1,0 +1,344 @@
+game_id,title,platforms,genre,release_year,price_usd,players,esrb_rating,description
+G001,Ashen Harbor,PlayStation 5;PC,Action,2017,9.99,Single-player,E,Fast-paced combat and skill-based challenges.
+G002,Aurora Circuit,PlayStation 4;Xbox One,Adventure,2024,22.99,Single-player|Online multiplayer,E10+,Explore a story-rich world and uncover its secrets.
+G003,Bastion of Embers,Xbox Series X|S;Nintendo Switch,RPG,2021,35.99,Single-player|Online multiplayer,T,"Build a character, make choices, and grow through a long campaign."
+G004,Below the Canopy,Xbox One,Strategy,2018,48.99,Single-player,M,"Plan ahead, manage resources, and outthink your opponents."
+G005,Beyond the Rift,Nintendo Switch;PlayStation 5;PC,Platformer,2025,61.99,Single-player|Online multiplayer,E,"Jump, explore, and master carefully designed levels."
+G006,Blackglass Frontier,PC;PlayStation 4,Puzzle,2022,13.99,Single-player|Online multiplayer,E10+,Solve thoughtful challenges at your own pace.
+G007,Blue Comet Rally,PlayStation 5,Racing,2019,26.99,Single-player,T,Compete on varied tracks with a focus on speed and control.
+G008,Brass & Bone,PlayStation 4;Xbox One,Simulation,2026,39.99,Single-player|Online multiplayer,M,"Create, manage, or customize a detailed world."
+G009,Breachpoint Zero,Xbox Series X|S;Nintendo Switch;PC,Sports,2023,52.99,Single-player|Online multiplayer,E,Play a team sport in solo or competitive modes.
+G010,Brightwater Tales,Xbox One,Cozy,2020,65.99,Single-player,E10+,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G011,Clockwork Orchard,Nintendo Switch;PlayStation 5,Action,2017,17.99,Single-player|Online multiplayer,T,Fast-paced combat and skill-based challenges.
+G012,Cloudline Drift,PC;PlayStation 4,Adventure,2024,30.99,Single-player|Online multiplayer,M,Explore a story-rich world and uncover its secrets.
+G013,Copperhead Canyon,PlayStation 5;PC,RPG,2021,43.99,Single-player,E,"Build a character, make choices, and grow through a long campaign."
+G014,Crimson Signal,PlayStation 4;Xbox One,Strategy,2018,56.99,Single-player|Online multiplayer,E10+,"Plan ahead, manage resources, and outthink your opponents."
+G015,Crown of Cinders,Xbox Series X|S;Nintendo Switch,Platformer,2025,69.99,Single-player|Online multiplayer,T,"Jump, explore, and master carefully designed levels."
+G016,Crystal Wilds,Xbox One,Puzzle,2022,21.99,Single-player,M,Solve thoughtful challenges at your own pace.
+G017,Dawn Patrol,Nintendo Switch;PlayStation 5;PC,Racing,2019,34.99,Single-player|Online multiplayer,E,Compete on varied tracks with a focus on speed and control.
+G018,Deepwood Keep,PC;PlayStation 4,Simulation,2026,47.99,Single-player|Online multiplayer,E10+,"Create, manage, or customize a detailed world."
+G019,Driftglass,PlayStation 5,Sports,2023,60.99,Single-player,T,Play a team sport in solo or competitive modes.
+G020,Echoes of Meridian,PlayStation 4;Xbox One,Cozy,2020,12.99,Single-player|Online multiplayer,M,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G021,Emberline,Xbox Series X|S;Nintendo Switch;PC,Action,2017,25.99,Single-player|Online multiplayer,E,Fast-paced combat and skill-based challenges.
+G022,Evernight Express,Xbox One,Adventure,2024,38.99,Single-player,E10+,Explore a story-rich world and uncover its secrets.
+G023,Fable of the Fallen Star,Nintendo Switch;PlayStation 5,RPG,2021,51.99,Single-player|Online multiplayer,T,"Build a character, make choices, and grow through a long campaign."
+G024,Far Horizon,PC;PlayStation 4,Strategy,2018,64.99,Single-player|Online multiplayer,M,"Plan ahead, manage resources, and outthink your opponents."
+G025,Fathomlight,PlayStation 5;PC,Platformer,2025,16.99,Single-player,E,"Jump, explore, and master carefully designed levels."
+G026,Fern & Frost,PlayStation 4;Xbox One,Puzzle,2022,29.99,Single-player|Online multiplayer,E10+,Solve thoughtful challenges at your own pace.
+G027,Fireside Friends,Xbox Series X|S;Nintendo Switch,Racing,2019,42.99,Single-player|Online multiplayer,T,Compete on varied tracks with a focus on speed and control.
+G028,Fjordrunner,Xbox One,Simulation,2026,55.99,Single-player,M,"Create, manage, or customize a detailed world."
+G029,Forgotten Frequency,Nintendo Switch;PlayStation 5;PC,Sports,2023,68.99,Single-player|Online multiplayer,E,Play a team sport in solo or competitive modes.
+G030,Foxfire Valley,PC;PlayStation 4,Cozy,2020,20.99,Single-player|Online multiplayer,E10+,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G031,Garden of Giants,PlayStation 5,Action,2017,33.99,Single-player,T,Fast-paced combat and skill-based challenges.
+G032,Glasswing,PlayStation 4;Xbox One,Adventure,2024,46.99,Single-player|Online multiplayer,M,Explore a story-rich world and uncover its secrets.
+G033,Goldleaf Grove,Xbox Series X|S;Nintendo Switch;PC,RPG,2021,59.99,Single-player|Online multiplayer,E,"Build a character, make choices, and grow through a long campaign."
+G034,Gravestone Galaxy,Xbox One,Strategy,2018,11.99,Single-player,E10+,"Plan ahead, manage resources, and outthink your opponents."
+G035,Greenhouse Rally,Nintendo Switch;PlayStation 5,Platformer,2025,24.99,Single-player|Online multiplayer,T,"Jump, explore, and master carefully designed levels."
+G036,Hollow Crown,PC;PlayStation 4,Puzzle,2022,37.99,Single-player|Online multiplayer,M,Solve thoughtful challenges at your own pace.
+G037,Honeycomb Harbor,PlayStation 5;PC,Racing,2019,50.99,Single-player,E,Compete on varied tracks with a focus on speed and control.
+G038,Ironwood Rebellion,PlayStation 4;Xbox One,Simulation,2026,63.99,Single-player|Online multiplayer,E10+,"Create, manage, or customize a detailed world."
+G039,Jade Monsoon,Xbox Series X|S;Nintendo Switch,Sports,2023,15.99,Single-player|Online multiplayer,T,Play a team sport in solo or competitive modes.
+G040,Juniper Junction,Xbox One,Cozy,2020,28.99,Single-player,M,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G041,Kingdoms of Kestrel,Nintendo Switch;PlayStation 5;PC,Action,2017,41.99,Single-player|Online multiplayer,E,Fast-paced combat and skill-based challenges.
+G042,Lantern Lake,PC;PlayStation 4,Adventure,2024,54.99,Single-player|Online multiplayer,E10+,Explore a story-rich world and uncover its secrets.
+G043,Last Light Outpost,PlayStation 5,RPG,2021,67.99,Single-player,T,"Build a character, make choices, and grow through a long campaign."
+G044,Lighthouse Keeper,PlayStation 4;Xbox One,Strategy,2018,19.99,Single-player|Online multiplayer,M,"Plan ahead, manage resources, and outthink your opponents."
+G045,Little Comet Club,Xbox Series X|S;Nintendo Switch;PC,Platformer,2025,32.99,Single-player|Online multiplayer,E,"Jump, explore, and master carefully designed levels."
+G046,Lumenfall,Xbox One,Puzzle,2022,45.99,Single-player,E10+,Solve thoughtful challenges at your own pace.
+G047,Marble Moon,Nintendo Switch;PlayStation 5,Racing,2019,58.99,Single-player|Online multiplayer,T,Compete on varied tracks with a focus on speed and control.
+G048,Midnight Dispatch,PC;PlayStation 4,Simulation,2026,10.99,Single-player|Online multiplayer,M,"Create, manage, or customize a detailed world."
+G049,Mossbound,PlayStation 5;PC,Sports,2023,23.99,Single-player,E,Play a team sport in solo or competitive modes.
+G050,Mountain & Machine,PlayStation 4;Xbox One,Cozy,2020,36.99,Single-player|Online multiplayer,E10+,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G051,Neon Orchard,Xbox Series X|S;Nintendo Switch,Action,2017,49.99,Single-player|Online multiplayer,T,Fast-paced combat and skill-based challenges.
+G052,Night Market Mysteries,Xbox One,Adventure,2024,62.99,Single-player,M,Explore a story-rich world and uncover its secrets.
+G053,Northstar Nomads,Nintendo Switch;PlayStation 5;PC,RPG,2021,14.99,Single-player|Online multiplayer,E,"Build a character, make choices, and grow through a long campaign."
+G054,Obsidian Skies,PC;PlayStation 4,Strategy,2018,27.99,Single-player|Online multiplayer,E10+,"Plan ahead, manage resources, and outthink your opponents."
+G055,Oldgrowth,PlayStation 5,Platformer,2025,40.99,Single-player,T,"Jump, explore, and master carefully designed levels."
+G056,Onyx Run,PlayStation 4;Xbox One,Puzzle,2022,53.99,Single-player|Online multiplayer,M,Solve thoughtful challenges at your own pace.
+G057,Paper Kingdom,Xbox Series X|S;Nintendo Switch;PC,Racing,2019,66.99,Single-player|Online multiplayer,E,Compete on varied tracks with a focus on speed and control.
+G058,Parcel Panic,Xbox One,Simulation,2026,18.99,Single-player,E10+,"Create, manage, or customize a detailed world."
+G059,Pinecone Pass,Nintendo Switch;PlayStation 5,Sports,2023,31.99,Single-player|Online multiplayer,T,Play a team sport in solo or competitive modes.
+G060,Prism Divide,PC;PlayStation 4,Cozy,2020,44.99,Single-player|Online multiplayer,M,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G061,Quiet Tides,PlayStation 5;PC,Action,2017,57.99,Single-player,E,Fast-paced combat and skill-based challenges.
+G062,Ravenrock,PlayStation 4;Xbox One,Adventure,2024,9.99,Single-player|Online multiplayer,E10+,Explore a story-rich world and uncover its secrets.
+G063,Redshift Racers,Xbox Series X|S;Nintendo Switch,RPG,2021,22.99,Single-player|Online multiplayer,T,"Build a character, make choices, and grow through a long campaign."
+G064,Rime & Ruin,Xbox One,Strategy,2018,35.99,Single-player,M,"Plan ahead, manage resources, and outthink your opponents."
+G065,Riverstone,Nintendo Switch;PlayStation 5;PC,Platformer,2025,48.99,Single-player|Online multiplayer,E,"Jump, explore, and master carefully designed levels."
+G066,Rooftop Rumble,PC;PlayStation 4,Puzzle,2022,61.99,Single-player|Online multiplayer,E10+,Solve thoughtful challenges at your own pace.
+G067,Rust & Stardust,PlayStation 5,Racing,2019,13.99,Single-player,T,Compete on varied tracks with a focus on speed and control.
+G068,Sable Coast,PlayStation 4;Xbox One,Simulation,2026,26.99,Single-player|Online multiplayer,M,"Create, manage, or customize a detailed world."
+G069,Saltwind Stories,Xbox Series X|S;Nintendo Switch;PC,Sports,2023,39.99,Single-player|Online multiplayer,E,Play a team sport in solo or competitive modes.
+G070,Sapphire Circuit,Xbox One,Cozy,2020,52.99,Single-player,E10+,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G071,Shadowglass,Nintendo Switch;PlayStation 5,Action,2017,65.99,Single-player|Online multiplayer,T,Fast-paced combat and skill-based challenges.
+G072,Shoreline Shift,PC;PlayStation 4,Adventure,2024,17.99,Single-player|Online multiplayer,M,Explore a story-rich world and uncover its secrets.
+G073,Silverpine,PlayStation 5;PC,RPG,2021,30.99,Single-player,E,"Build a character, make choices, and grow through a long campaign."
+G074,Skybound Courier,PlayStation 4;Xbox One,Strategy,2018,43.99,Single-player|Online multiplayer,E10+,"Plan ahead, manage resources, and outthink your opponents."
+G075,Slow Bloom,Xbox Series X|S;Nintendo Switch,Platformer,2025,56.99,Single-player|Online multiplayer,T,"Jump, explore, and master carefully designed levels."
+G076,Solaris Station,Xbox One,Puzzle,2022,69.99,Single-player,M,Solve thoughtful challenges at your own pace.
+G077,Sparrow's End,Nintendo Switch;PlayStation 5;PC,Racing,2019,21.99,Single-player|Online multiplayer,E,Compete on varied tracks with a focus on speed and control.
+G078,Starling Vale,PC;PlayStation 4,Simulation,2026,34.99,Single-player|Online multiplayer,E10+,"Create, manage, or customize a detailed world."
+G079,Stone & Song,PlayStation 5,Sports,2023,47.99,Single-player,T,Play a team sport in solo or competitive modes.
+G080,Stormglass,PlayStation 4;Xbox One,Cozy,2020,60.99,Single-player|Online multiplayer,M,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G081,Sunken Signal,Xbox Series X|S;Nintendo Switch;PC,Action,2017,12.99,Single-player|Online multiplayer,E,Fast-paced combat and skill-based challenges.
+G082,Sunrise Speedway,Xbox One,Adventure,2024,25.99,Single-player,E10+,Explore a story-rich world and uncover its secrets.
+G083,Tanglewood,Nintendo Switch;PlayStation 5,RPG,2021,38.99,Single-player|Online multiplayer,T,"Build a character, make choices, and grow through a long campaign."
+G084,Thistle & Thorn,PC;PlayStation 4,Strategy,2018,51.99,Single-player|Online multiplayer,M,"Plan ahead, manage resources, and outthink your opponents."
+G085,Three Rivers,PlayStation 5;PC,Platformer,2025,64.99,Single-player,E,"Jump, explore, and master carefully designed levels."
+G086,Thunderhead,PlayStation 4;Xbox One,Puzzle,2022,16.99,Single-player|Online multiplayer,E10+,Solve thoughtful challenges at your own pace.
+G087,Tidepool Town,Xbox Series X|S;Nintendo Switch,Racing,2019,29.99,Single-player|Online multiplayer,T,Compete on varied tracks with a focus on speed and control.
+G088,Timberline Trials,Xbox One,Simulation,2026,42.99,Single-player,M,"Create, manage, or customize a detailed world."
+G089,Tin Can Galaxy,Nintendo Switch;PlayStation 5;PC,Sports,2023,55.99,Single-player|Online multiplayer,E,Play a team sport in solo or competitive modes.
+G090,Underbridge,PC;PlayStation 4,Cozy,2020,68.99,Single-player|Online multiplayer,E10+,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G091,Violet Voltage,PlayStation 5,Action,2017,20.99,Single-player,T,Fast-paced combat and skill-based challenges.
+G092,Wanderlight,PlayStation 4;Xbox One,Adventure,2024,33.99,Single-player|Online multiplayer,M,Explore a story-rich world and uncover its secrets.
+G093,Warmachine Valley,Xbox Series X|S;Nintendo Switch;PC,RPG,2021,46.99,Single-player|Online multiplayer,E,"Build a character, make choices, and grow through a long campaign."
+G094,Westward Wake,Xbox One,Strategy,2018,59.99,Single-player,E10+,"Plan ahead, manage resources, and outthink your opponents."
+G095,Whispering Pines,Nintendo Switch;PlayStation 5,Platformer,2025,11.99,Single-player|Online multiplayer,T,"Jump, explore, and master carefully designed levels."
+G096,Wildflower Way,PC;PlayStation 4,Puzzle,2022,24.99,Single-player|Online multiplayer,M,Solve thoughtful challenges at your own pace.
+G097,Winter's Lantern,PlayStation 5;PC,Racing,2019,37.99,Single-player,E,Compete on varied tracks with a focus on speed and control.
+G098,Woven Worlds,PlayStation 4;Xbox One,Simulation,2026,50.99,Single-player|Online multiplayer,E10+,"Create, manage, or customize a detailed world."
+G099,Yellow Kite,Xbox Series X|S;Nintendo Switch,Sports,2023,63.99,Single-player|Online multiplayer,T,Play a team sport in solo or competitive modes.
+G100,Zephyr's Crossing,Xbox One,Cozy,2020,15.99,Single-player,M,"Enjoy a relaxed, friendly experience with low-pressure goals."
+G101,Baldur’s Gate: Enhanced Edition,PC,RPG,1998,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G102,Baldur’s Gate II: Enhanced Edition,PC,RPG,2000,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G103,Neverwinter Nights: Enhanced Edition,PC,RPG,2002,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G104,Star Wars: Knights of the Old Republic,PC,RPG,2003,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G105,Jade Empire: Special Edition,PC,RPG,2005,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G106,Mass Effect,PC,RPG,2007,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G107,Mass Effect 2,PC,RPG,2010,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G108,Mass Effect 3,PC,RPG,2012,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G109,Mass Effect Legendary Edition,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G110,Mass Effect: Andromeda,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G111,Dragon Age: Origins,PC,RPG,2009,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G112,Dragon Age II,PC,RPG,2011,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G113,Dragon Age: Inquisition,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G114,Dragon Age: The Veilguard,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G115,Anthem,PC,Action,2019,39.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
+G116,Star Wars: The Old Republic,PC,RPG,2011,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G117,Divine Divinity,PC,RPG,2002,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G118,Beyond Divinity,PC,RPG,2004,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G119,Divinity II: Developer’s Cut,PC,RPG,2009,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G120,Divinity: Dragon Commander,PC,Strategy,2013,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G121,Divinity: Original Sin - Enhanced Edition,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G122,Divinity: Original Sin 2 - Definitive Edition,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G123,Baldur’s Gate 3,PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G124,Jurassic Park: Operation Genesis,PC,Simulation,2003,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G125,Jurassic Park: The Game,PC,Adventure,2011,19.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G126,LEGO Jurassic World,PC,Adventure,2015,19.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G127,Jurassic World Evolution,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G128,Jurassic World Evolution 2,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G129,Jurassic World Aftermath,,Adventure,2020,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G130,Jurassic Park Classic Games Collection,PC,Action,2023,59.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
+G131,The Isle,PC,Survival,2015,19.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G132,Path of Titans,PC,Survival,2020,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G133,Primal Carnage: Extinction,PC,Action,2012,19.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
+G134,ARK: Survival Evolved,PC,Survival,2017,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G135,ARK: Survival Ascended,PC,Survival,2023,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G136,Prehistoric Kingdom,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G137,Parkasaurus,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G138,Dinosaur Fossil Hunter,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G139,Zoo Tycoon,PC,Simulation,2001,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G140,Zoo Tycoon 2,PC,Simulation,2004,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G141,Zoo Tycoon: Ultimate Animal Collection,PC,Simulation,2017,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G142,Wildlife Park 2,PC,Simulation,2006,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G143,Wildlife Park 3,PC,Simulation,2010,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G144,Let’s Build a Zoo,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G145,Megaquarium,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G146,Parkitect,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G147,Planet Zoo,PC,Simulation,2019,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G148,Planet Coaster,PC,Simulation,2016,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G149,Planet Coaster 2,PC,Simulation,2024,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G150,RollerCoaster Tycoon Deluxe,PC,Simulation,1999,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G151,RollerCoaster Tycoon 2: Triple Thrill Pack,PC,Simulation,2002,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G152,RollerCoaster Tycoon 3: Complete Edition,PC,Simulation,2004,9.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G153,RollerCoaster Tycoon Classic,PC,Simulation,2017,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G154,RollerCoaster Tycoon World,PC,Simulation,2016,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G155,Park Beyond,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G156,Two Point Hospital,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G157,Two Point Campus,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G158,Two Point Museum,PC,Simulation,2025,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G159,Project Highrise,PC,Simulation,2016,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G160,Bear and Breakfast,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G161,The Elder Scrolls III: Morrowind,PC,RPG,2002,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G162,The Elder Scrolls IV: Oblivion,PC,RPG,2006,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G163,The Elder Scrolls V: Skyrim Special Edition,PC,RPG,2016,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G164,The Elder Scrolls Online,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G165,Fallout 3,PC,RPG,2008,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G166,Fallout: New Vegas,PC,RPG,2010,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G167,Fallout 4,PC,RPG,2015,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G168,Fallout 76,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G169,Starfield,PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G170,The Witcher: Enhanced Edition,PC,RPG,2007,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G171,The Witcher 2: Assassins of Kings,PC,RPG,2011,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G172,The Witcher 3: Wild Hunt,PC,RPG,2015,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G173,Cyberpunk 2077,PC,RPG,2020,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G174,Kingdom Come: Deliverance,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G175,Kingdom Come: Deliverance II,PC,RPG,2025,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G176,GreedFall,PC,RPG,2019,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G177,GreedFall II: The Dying World,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G178,Pillars of Eternity,PC,RPG,2015,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G179,Pillars of Eternity II: Deadfire,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G180,Pathfinder: Kingmaker,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G181,Pathfinder: Wrath of the Righteous,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G182,Tyranny,PC,RPG,2016,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G183,Wasteland 2: Director’s Cut,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G184,Wasteland 3,PC,RPG,2020,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G185,Disco Elysium - The Final Cut,PC,RPG,2019,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G186,Planescape: Torment: Enhanced Edition,PC,RPG,1999,9.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G187,Torment: Tides of Numenera,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G188,Dragon’s Dogma: Dark Arisen,PC,RPG,2012,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G189,Dragon’s Dogma 2,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G190,ELEX,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G191,ELEX II,PC,RPG,2022,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G192,Outward: Definitive Edition,PC,RPG,2019,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G193,The Outer Worlds,PC,RPG,2019,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G194,Avowed,PC,RPG,2025,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G195,South Park: The Stick of Truth,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G196,South Park: The Fractured but Whole,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G197,Sea of Stars,PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G198,Chained Echoes,PC,RPG,2022,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G199,Octopath Traveler,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G200,Octopath Traveler II,PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G201,Persona 4 Golden,PC,RPG,2012,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G202,Persona 5 Royal,PC,RPG,2019,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G203,Persona 3 Reload,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G204,Yakuza: Like a Dragon,PC,RPG,2020,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G205,Like a Dragon: Infinite Wealth,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G206,Tales of Arise,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G207,Final Fantasy VII Remake Intergrade,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G208,Final Fantasy XVI,PC,RPG,2024,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G209,NieR:Automata,PC,RPG,2017,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G210,Horizon Zero Dawn Complete Edition,PC,Adventure,2020,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G211,Horizon Forbidden West Complete Edition,PC,Adventure,2024,59.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G212,Life is Strange,PC,Adventure,2015,19.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G213,Life is Strange: True Colors,PC,Adventure,2021,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G214,Firewatch,PC,Adventure,2016,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G215,What Remains of Edith Finch,PC,Adventure,2017,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G216,The Talos Principle 2,PC,Puzzle,2023,59.99,Single-player,,Puzzle-focused game built around solving challenges. Estimated reference price; verify current store pricing.
+G217,The Witness,PC,Puzzle,2016,39.99,Single-player,,Puzzle-focused game built around solving challenges. Estimated reference price; verify current store pricing.
+G218,Outer Wilds,PC,Adventure,2019,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G219,Return of the Obra Dinn,PC,Adventure,2018,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G220,Pentiment,PC,Adventure,2022,59.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G221,XCOM: Enemy Unknown,PC,Strategy,2012,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G222,XCOM 2,PC,Strategy,2016,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G223,XCOM: Chimera Squad,PC,Strategy,2020,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G224,Jagged Alliance 3,PC,Strategy,2023,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G225,Wartales,PC,Strategy,2023,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G226,BattleTech,PC,Strategy,2018,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G227,Gears Tactics,PC,Strategy,2020,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G228,Phoenix Point,PC,Strategy,2019,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G229,The Banner Saga,PC,RPG,2014,19.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G230,The Banner Saga 2,PC,RPG,2016,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G231,The Banner Saga 3,PC,RPG,2018,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G232,Tactics Ogre: Reborn,PC,RPG,2022,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G233,Triangle Strategy,PC,RPG,2022,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G234,Wildermyth,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G235,Solasta: Crown of the Magister,PC,RPG,2021,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G236,Darkest Dungeon,PC,RPG,2016,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G237,Darkest Dungeon II,PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G238,Battle Brothers,PC,Strategy,2017,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G239,Into the Breach,PC,Strategy,2018,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G240,Fae Tactics,PC,RPG,2020,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G241,The Dungeon of Naheulbeuk: The Amulet of Chaos,PC,RPG,2020,39.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G242,Gloomhaven,PC,Strategy,2021,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G243,Hard West 2,PC,Strategy,2022,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G244,Showgunners,PC,Strategy,2023,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G245,Marvel’s Midnight Suns,PC,Strategy,2022,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G246,"Warhammer 40,000: Rogue Trader",PC,RPG,2023,59.99,Single-player,,Story-focused role-playing game. Estimated reference price; verify current store pricing.
+G247,"Warhammer 40,000: Mechanicus",PC,Strategy,2018,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G248,"Warhammer 40,000: Chaos Gate - Daemonhunters",PC,Strategy,2022,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G249,Total War: Warhammer III,PC,Strategy,2022,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G250,Civilization VI,PC,Strategy,2016,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G251,Civilization VII,PC,Strategy,2025,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G252,Age of Empires II: Definitive Edition,PC,Strategy,2019,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G253,Age of Empires IV,PC,Strategy,2021,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G254,Age of Mythology: Retold,PC,Strategy,2024,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G255,Company of Heroes 3,PC,Strategy,2023,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G256,Stellaris,PC,Strategy,2016,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G257,Crusader Kings III,PC,Strategy,2020,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G258,Europa Universalis IV,PC,Strategy,2013,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G259,Hearts of Iron IV,PC,Strategy,2016,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G260,Victoria 3,PC,Strategy,2022,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G261,Endless Legend,PC,Strategy,2014,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G262,Old World,PC,Strategy,2021,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G263,Frostpunk,PC,Strategy,2018,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G264,Frostpunk 2,PC,Strategy,2024,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G265,Against the Storm,PC,Strategy,2023,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G266,Northgard,PC,Strategy,2018,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G267,Desperados III,PC,Strategy,2020,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G268,Shadow Tactics: Blades of the Shogun,PC,Strategy,2016,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G269,Cities: Skylines,PC,Simulation,2015,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G270,Cities: Skylines II,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G271,Tropico 6,PC,Simulation,2019,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G272,Surviving Mars,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G273,Surviving the Aftermath,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G274,RimWorld,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G275,Dwarf Fortress,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G276,Oxygen Not Included,PC,Simulation,2019,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G277,Prison Architect,PC,Simulation,2015,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G278,Project Hospital,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G279,The Sims 4,PC,Simulation,2014,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G280,The Sims 3,PC,Simulation,2009,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G281,House Flipper,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G282,House Flipper 2,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G283,Gas Station Simulator,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G284,Supermarket Simulator,PC,Simulation,2024,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G285,Car Mechanic Simulator 2021,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G286,Farming Simulator 22,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G287,Farming Simulator 25,PC,Simulation,2024,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G288,Euro Truck Simulator 2,PC,Simulation,2012,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G289,American Truck Simulator,PC,Simulation,2016,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G290,Microsoft Flight Simulator,PC,Simulation,2020,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G291,PowerWash Simulator,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G292,PC Building Simulator,PC,Simulation,2018,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G293,PC Building Simulator 2,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G294,Football Manager 2024,PC,Sports,2023,59.99,Single-player,,Sports-themed game. Estimated reference price; verify current store pricing.
+G295,Kerbal Space Program,PC,Simulation,2015,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G296,Kerbal Space Program 2,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G297,Timberborn,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G298,Banished,PC,Simulation,2014,19.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G299,Foundation,PC,Simulation,2019,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G300,Manor Lords,PC,Strategy,2024,59.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G301,Farthest Frontier,PC,Simulation,2022,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G302,Anno 1800,PC,Strategy,2019,39.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G303,Anno 1404: History Edition,PC,Strategy,2009,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G304,Anno 2070,PC,Strategy,2011,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G305,Anno 2205,PC,Strategy,2015,19.99,Single-player,,Strategy game focused on tactical or long-term planning. Estimated reference price; verify current store pricing.
+G306,Big Ambitions,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G307,Startup Company,PC,Simulation,2017,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G308,Subnautica,PC,Survival,2018,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G309,Subnautica: Below Zero,PC,Survival,2021,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G310,Valheim,PC,Survival,2021,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G311,Enshrouded,PC,Survival,2024,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G312,Grounded,PC,Survival,2022,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G313,Raft,PC,Survival,2022,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G314,The Forest,PC,Survival,2018,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G315,Sons of the Forest,PC,Survival,2024,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G316,Green Hell,PC,Survival,2019,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G317,Conan Exiles,PC,Survival,2018,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G318,No Man’s Sky,PC,Adventure,2016,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G319,The Long Dark,PC,Survival,2017,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G320,Astroneer,PC,Adventure,2019,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G321,Satisfactory,PC,Simulation,2024,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G322,Factorio,PC,Simulation,2020,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G323,Dyson Sphere Program,PC,Simulation,2021,39.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G324,Terraria,PC,Adventure,2011,19.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G325,Core Keeper,PC,Adventure,2024,59.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G326,Starbound,PC,Adventure,2016,39.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G327,Don’t Starve,PC,Survival,2013,19.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G328,Don’t Starve Together,PC,Survival,2016,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G329,Project Zomboid,PC,Survival,2013,19.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G330,7 Days to Die,PC,Survival,2013,19.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G331,State of Decay 2: Juggernaut Edition,PC,Survival,2020,39.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G332,DayZ,PC,Survival,2013,19.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G333,The Planet Crafter,PC,Survival,2024,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G334,Pacific Drive,PC,Survival,2024,59.99,Single-player,,Survival game focused on exploration and resource management. Estimated reference price; verify current store pricing.
+G335,Dredge,PC,Adventure,2023,59.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G336,Dave the Diver,PC,Adventure,2023,59.99,Single-player,,Adventure game focused on exploration and discovery. Estimated reference price; verify current store pricing.
+G337,Spiritfarer: Farewell Edition,PC,Cozy,2020,39.99,Single-player,,Relaxed game focused on low-pressure activities. Estimated reference price; verify current store pricing.
+G338,Stardew Valley,PC,Cozy,2016,39.99,Single-player,,Relaxed game focused on low-pressure activities. Estimated reference price; verify current store pricing.
+G339,My Time at Sandrock,PC,Simulation,2023,59.99,Single-player,,"Simulation game focused on building, management, or systems. Estimated reference price; verify current store pricing."
+G340,Coral Island,PC,Cozy,2023,59.99,Single-player,,Relaxed game focused on low-pressure activities. Estimated reference price; verify current store pricing.
+G341,Cult of the Lamb,PC,Action,2022,59.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
+G342,Hades,PC,Action,2020,39.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
+G343,Hades II,PC,Action,2024,59.99,Single-player,,Action game focused on combat and real-time challenges. Estimated reference price; verify current store pricing.
